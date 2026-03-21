@@ -6,7 +6,7 @@ permalink: /docs/
 
 # Docs
 
-A collection of posters, reports, and certificates.
+A collection of posters, awards, and technical reports.
 
 ## Posters
 - [Constraining Disk Reprocessing in Active Galactic Nuclei](/docs/soft-excess-poster.pdf)
