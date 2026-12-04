@@ -97,6 +97,7 @@ nav { gap:23px; }
 
 
 
+
 /* Slightly larger body text */
 body { font-size: 20px; }
 .affiliation { font-size: 18px; }
@@ -104,15 +105,26 @@ body { font-size: 20px; }
 .proposal-status { font-size: 18px; }
 .topic p { font-size: 18px; }
 
-/* Pure black text in the About me section */
-.about p { color: #000000; opacity: 1; }
+/* Black text in the About me section */
+.about h2, .about p { color: #000000; opacity: 1; }
 
-/* Traditional hyperlink colours for the publication title only */
-.publication h3 a:link { color: #0000ee; }
-.publication h3 a:visited { color: #551a8b; }
-.publication h3 a:hover { text-decoration: underline; }
+/* Black text in publications and observing proposals */
+#publications, #proposals { color: #000000; }
+#publications h2, #proposals h2, #proposals h3 { color: #000000; }
+#publications p, #proposals p, #publications .authors, #proposals .entry-meta, #proposals .proposal-status { color: #000000; opacity: 1; }
 
-/* Reduce spacing between publications and proposals */
+/* Traditional hyperlinks for papers and documents only */
+.publication h3 a:link, .paper-links a:link, .work-row a[href$=".pdf"]:link, .research-detail a[href$=".pdf"]:link { color: #0000ee; }
+.publication h3 a:visited, .paper-links a:visited, .work-row a[href$=".pdf"]:visited, .research-detail a[href$=".pdf"]:visited { color: #551a8b; }
+.publication h3 a:hover, .paper-links a:hover, .work-row a[href$=".pdf"]:hover, .research-detail a[href$=".pdf"]:hover { text-decoration: underline; }
+
+/* Spacing between publications and observing proposals */
 #publications { padding-bottom: 0; }
 #publications .publication { padding-bottom: 0; }
-#proposals { padding-top: 18px; }
+#proposals { padding-top: 35px; }
+
+/* Reduce spacing between individual proposals */
+#proposals .proposal-list { grid-template-columns: 1fr; gap: 12px; }
+#proposals .proposal { padding-top: 16px; padding-bottom: 0; margin-bottom: 0; }
+#proposals .proposal p { margin-bottom: 10px; }
+#proposals .proposal-status { margin-bottom: 0; }
