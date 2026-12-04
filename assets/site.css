@@ -131,3 +131,13 @@ body { font-size: 20px; }
 #proposals .proposal { padding-top: 14px; padding-bottom: 0; margin-bottom: 0; }
 #proposals .proposal p { margin-bottom: 10px; }
 #proposals .proposal-status { margin-bottom: 0; }
+
+/* Readable academic text and responsive line wrapping */
+.about p, .publication p, .proposal p, .research-detail p, .research-detail li, .page-head .intro, .resource-group p, .resource-group li, .topic p { font-family: Arial, Helvetica, sans-serif; font-size: 18px; line-height: 1.55; }
+.publication .entry-meta, .publication .authors, .proposal .entry-meta, .proposal .proposal-status, .proposal .proposal-note { font-size: 16px; }
+.publication { max-width: none; }
+.hero > *, .about > *, .research-detail > *, .work-row > *, .proposal-list > * { min-width: 0; }
+.publication h3, .proposal h3, .research-detail h2, .work-row a, .page-head h1, .hero .lead { text-wrap: balance; overflow-wrap: break-word; }
+.about p, .publication p, .proposal p, .research-detail p, .page-head .intro { text-wrap: pretty; overflow-wrap: break-word; }
+.paper-links { flex-wrap: wrap; }
+@media (max-width: 760px) { .about p, .publication p, .proposal p, .research-detail p, .research-detail li, .page-head .intro, .resource-group p, .resource-group li, .topic p { font-size: 17px; } .publication h3, .proposal h3 { font-size: 23px; } }
