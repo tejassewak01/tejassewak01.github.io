@@ -108,23 +108,26 @@ body { font-size: 20px; }
 /* Black text in the About me section */
 .about h2, .about p { color: #000000; opacity: 1; }
 
+/* Black normal text across Research, CV and Resources */
+.page-head .intro, .research-detail p, .research-detail li, .resource-group p, .resource-group li, .work-type, .format, .topic p, .topic .tag, .quote, .portrait figcaption { color: #000000; opacity: 1; }
+
 /* Black text in publications and observing proposals */
 #publications, #proposals { color: #000000; }
 #publications h2, #proposals h2, #proposals h3 { color: #000000; }
-#publications p, #proposals p, #publications .authors, #proposals .entry-meta, #proposals .proposal-status { color: #000000; opacity: 1; }
+#publications p, #proposals p, .entry-meta, .authors, .proposal-status, .proposal-note { color: #000000; opacity: 1; }
 
-/* Traditional hyperlinks for papers and documents only */
-.publication h3 a:link, .paper-links a:link, .work-row a[href$=".pdf"]:link, .research-detail a[href$=".pdf"]:link { color: #0000ee; }
-.publication h3 a:visited, .paper-links a:visited, .work-row a[href$=".pdf"]:visited, .research-detail a[href$=".pdf"]:visited { color: #551a8b; }
-.publication h3 a:hover, .paper-links a:hover, .work-row a[href$=".pdf"]:hover, .research-detail a[href$=".pdf"]:hover { text-decoration: underline; }
+/* Traditional hyperlink colours for papers and documents only */
+.publication h3 a:link, .paper-links a:link, .work-row a[href$=".pdf"]:link, .research-detail a[href$=".pdf"]:link, .research-detail a[href$="#publications"]:link { color: #0000ee; }
+.publication h3 a:visited, .paper-links a:visited, .work-row a[href$=".pdf"]:visited, .research-detail a[href$=".pdf"]:visited, .research-detail a[href$="#publications"]:visited { color: #551a8b; }
+.publication h3 a:hover, .paper-links a:hover, .work-row a[href$=".pdf"]:hover, .research-detail a[href$=".pdf"]:hover, .research-detail a[href$="#publications"]:hover { text-decoration: underline; }
 
 /* Spacing between publications and observing proposals */
 #publications { padding-bottom: 0; }
 #publications .publication { padding-bottom: 0; }
-#proposals { padding-top: 35px; }
+#proposals { padding-top: 40px; }
 
-/* Reduce spacing between individual proposals */
-#proposals .proposal-list { grid-template-columns: 1fr; gap: 12px; }
-#proposals .proposal { padding-top: 16px; padding-bottom: 0; margin-bottom: 0; }
+/* Compact spacing between individual proposals */
+#proposals .proposal-list { grid-template-columns: 1fr; gap: 10px; }
+#proposals .proposal { padding-top: 14px; padding-bottom: 0; margin-bottom: 0; }
 #proposals .proposal p { margin-bottom: 10px; }
 #proposals .proposal-status { margin-bottom: 0; }
