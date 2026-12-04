@@ -70,7 +70,7 @@ footer a { color:#fff; font-size:14px; }
 
 .profile-links { display:flex; flex-wrap:wrap; gap:20px; margin-top:22px; font-size:15px; }
 .publication { border-top:1px solid var(--line); padding:25px 0; max-width:900px; }
-.publication h3 { font-size:28px; line-height:1.35; }
+.publication h3 { font-size:23px; line-height:1.35; }
 .publication h3 a { color:var(--ink); text-decoration:none; }
 .publication h3 a:hover { text-decoration:underline; }
 .entry-meta,.authors { color:var(--muted); font-size:15px; }
@@ -117,8 +117,8 @@ body { font-size: 20px; }
 #publications p, #proposals p, .entry-meta, .authors, .proposal-status, .proposal-note { color: #000000; opacity: 1; }
 
 /* Keep paper and document links blue regardless of browsing history */
-.publication h3 a, .paper-links a, .work-row a[href$=".pdf"], .research-detail a[href$=".pdf"], .research-detail a[href$="#publications"] { color: #0000ee; }
-.publication h3 a:hover, .paper-links a:hover, .work-row a[href$=".pdf"]:hover, .research-detail a[href$=".pdf"]:hover, .research-detail a[href$="#publications"]:hover { text-decoration: underline; }
+.publication h3 a, .paper-links a, .work-row a[href$=".pdf"], .research-detail a[href$=".pdf"], .research-detail a[href="https://arxiv.org/abs/2611.17439"] { color: #0000ee; }
+.publication h3 a:hover, .paper-links a:hover, .work-row a[href$=".pdf"]:hover, .research-detail a[href$=".pdf"]:hover, .research-detail a[href="https://arxiv.org/abs/2611.17439"]:hover { text-decoration: underline; }
 
 /* Spacing between publications and observing proposals */
 #publications { padding-bottom: 0; }
@@ -139,4 +139,9 @@ body { font-size: 20px; }
 .publication h3, .proposal h3, .research-detail h2, .work-row a, .page-head h1, .hero .lead { text-wrap: balance; overflow-wrap: break-word; }
 .about p, .publication p, .proposal p, .research-detail p, .page-head .intro { text-wrap: pretty; overflow-wrap: break-word; }
 .paper-links { flex-wrap: wrap; }
-@media (max-width: 760px) { .about p, .publication p, .proposal p, .research-detail p, .research-detail li, .page-head .intro, .resource-group p, .resource-group li, .topic p { font-size: 17px; } .publication h3, .proposal h3 { font-size: 23px; } }
+@media (max-width: 760px) { .about p, .publication p, .proposal p, .research-detail p, .research-detail li, .page-head .intro, .resource-group p, .resource-group li, .topic p { font-size: 17px; } .publication h3 { font-size: 21px; } .proposal h3 { font-size: 23px; } }
+
+/* Publication title and observing programme typography */
+#publications .publication h3 { color: #000000; }
+#proposals .proposal .entry-meta { font-size: 19px; font-weight: 700; }
+@media (max-width: 760px) { #proposals .proposal .entry-meta { font-size: 18px; } }
