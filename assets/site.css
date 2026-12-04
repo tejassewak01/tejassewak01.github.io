@@ -145,3 +145,18 @@ body { font-size: 20px; }
 #publications .publication h3 { color: #000000; }
 #proposals .proposal .entry-meta { font-size: 19px; font-weight: 700; }
 @media (max-width: 760px) { #proposals .proposal .entry-meta { font-size: 18px; } }
+
+/* Compact navigation and homepage introduction */
+.nav-row { min-height: 56px; justify-content: flex-end; padding: 0; }
+.hero { grid-template-columns: minmax(0, 1fr) minmax(0, 300px); gap: 50px; padding: 28px 0 26px; }
+.hero h1 { margin-bottom: 12px; }
+.hero .lead { max-width: 100%; margin-bottom: 12px; }
+.hero .affiliation { line-height: 1.45; margin-bottom: 0; }
+.hero .actions { margin-top: 15px; }
+.hero .profile-links { margin-top: 12px; }
+.hero .portrait { width: 100%; max-width: 300px; justify-self: end; }
+.about { grid-template-columns: minmax(0, .65fr) minmax(0, 2.1fr); gap: 40px; padding: 22px 0; }
+.about p { margin-bottom: 12px; }
+.about p:last-child, .about h2 { margin-bottom: 0; }
+#publications { padding-top: 26px; }
+@media (max-width: 760px) { .nav-row { min-height: 56px; justify-content: center; padding: 5px 0; } .nav-row nav { justify-content: center; } .hero { grid-template-columns: 1fr; gap: 20px; padding: 24px 0; } .hero .portrait { max-width: 240px; justify-self: start; } .about { grid-template-columns: 1fr; gap: 12px; padding: 22px 0; } #publications { padding-top: 24px; } }
