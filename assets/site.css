@@ -97,13 +97,15 @@ nav { gap:23px; }
 
 
 
-
 /* Slightly larger body text */
-body { font-size: 19px; }
+body { font-size: 20px; }
 .affiliation { font-size: 18px; }
-.entry-meta, .authors { font-size: 17px; }
+.entry-meta, .authors { font-size: 18px; }
 .proposal-status { font-size: 18px; }
 .topic p { font-size: 18px; }
+
+/* Pure black text in the About me section */
+.about p { color: #000000; opacity: 1; }
 
 /* Traditional hyperlink colours for the publication title only */
 .publication h3 a:link { color: #0000ee; }
