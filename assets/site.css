@@ -94,3 +94,35 @@ nav { gap:23px; }
 .quote { font-size:21px; text-align:left; padding:30px 0; border-top:0; }
 .button { border-radius:4px; }
 @media(max-width:760px) { .hero { grid-template-columns:1fr; gap:30px; padding:35px 0; } .about { grid-template-columns:1fr; gap:10px; } .hero .lead { font-size:21px; } }
+
+
+
+/* Black text throughout the website */
+:root { --ink: #000000; --muted: #000000; }
+body { color: #000000; }
+h1, h2, h3, h4 { color: #000000; }
+.about p, .affiliation, .entry-meta, .authors, .proposal-status, .proposal-note, .eyebrow, .topic p, .topic .tag, .work-type, .format, .quote, .page-head .intro, .research-detail p, .portrait figcaption { color: #000000; opacity: 1; }
+
+/* Traditional hyperlink colours */
+a:link { color: #0000ee !important; }
+a:visited { color: #551a8b !important; }
+a:active { color: #ff0000 !important; }
+a:hover { text-decoration: underline; }
+.publication h3 a, .work-row a { text-decoration: underline; }
+
+/* Preserve buttons with readable hyperlink colours */
+.button, .button.secondary { background: #ffffff; border-color: #000000; }
+.button:hover, .button.secondary:hover { background: #ffffff; }
+
+/* Footer with readable black text and traditional links */
+footer { background: #ffffff; color: #000000; border-top: 1px solid var(--line); }
+footer p { color: #000000; opacity: 1; }
+
+/* Reduce gap between publications and observing proposals */
+#publications { padding-bottom: 0; margin-bottom: 0; }
+#publications .publication { padding-bottom: 0; margin-bottom: 0; }
+#publications .paper-links { margin-bottom: 0; }
+#proposals { padding-top: 18px; margin-top: 0; }
+
+/* Keep proposals vertically arranged */
+#proposals .proposal-list { grid-template-columns: 1fr; gap: 15px; }
