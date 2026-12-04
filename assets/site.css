@@ -116,9 +116,8 @@ body { font-size: 20px; }
 #publications h2, #proposals h2, #proposals h3 { color: #000000; }
 #publications p, #proposals p, .entry-meta, .authors, .proposal-status, .proposal-note { color: #000000; opacity: 1; }
 
-/* Traditional hyperlink colours for papers and documents only */
-.publication h3 a:link, .paper-links a:link, .work-row a[href$=".pdf"]:link, .research-detail a[href$=".pdf"]:link, .research-detail a[href$="#publications"]:link { color: #0000ee; }
-.publication h3 a:visited, .paper-links a:visited, .work-row a[href$=".pdf"]:visited, .research-detail a[href$=".pdf"]:visited, .research-detail a[href$="#publications"]:visited { color: #551a8b; }
+/* Keep paper and document links blue regardless of browsing history */
+.publication h3 a, .paper-links a, .work-row a[href$=".pdf"], .research-detail a[href$=".pdf"], .research-detail a[href$="#publications"] { color: #0000ee; }
 .publication h3 a:hover, .paper-links a:hover, .work-row a[href$=".pdf"]:hover, .research-detail a[href$=".pdf"]:hover, .research-detail a[href$="#publications"]:hover { text-decoration: underline; }
 
 /* Spacing between publications and observing proposals */
