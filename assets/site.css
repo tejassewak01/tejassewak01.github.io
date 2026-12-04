@@ -107,3 +107,33 @@ nav { gap:23px; }
     .page-head { max-width: 1800px; }
     .proposal-list { gap: 60px; }
 }
+
+/* Typography adjustments */
+body { font-size: 19px; }
+.brand { font-size: 28px; }
+nav a { font-size: 17px; }
+.hero h1 { font-size: clamp(46px, 5.5vw, 76px); }
+.hero .lead { font-size: 26px; }
+.affiliation { font-size: 18px; }
+h2 { font-size: 40px; }
+h3 { font-size: 28px; }
+.button, .contact-link, .profile-links { font-size: 17px; }
+.publication h3 { font-size: 30px; }
+.entry-meta, .authors { font-size: 17px; }
+.paper-links { font-size: 18px; }
+.proposal h3 { font-size: 28px; }
+.proposal-status { font-size: 18px; }
+.proposal-note { font-size: 16px; }
+.topic p { font-size: 18px; }
+.section-heading a { font-size: 17px; }
+.research-detail h2, .resource-group h2 { font-size: 32px; }
+footer p, footer a { font-size: 16px; }
+
+@media (max-width: 760px) {
+    body { font-size: 17px; }
+    .hero h1 { font-size: 52px; }
+    .hero .lead { font-size: 23px; }
+    h2 { font-size: 32px; }
+    .publication h3 { font-size: 25px; }
+    nav a { font-size: 16px; }
+}
