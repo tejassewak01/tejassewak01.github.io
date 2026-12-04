@@ -148,7 +148,7 @@ body { font-size: 20px; }
 
 /* Preserve original layout; slightly reduce vertical whitespace */
 .nav-row { justify-content: flex-end; min-height: 80px; }
-.hero { padding-top: 48px; padding-bottom: 40px; }
-.about { padding-top: 32px; padding-bottom: 32px; }
-#publications { padding-top: 42px; }
+.hero { padding-top: 40px; padding-bottom: 32px; }
+.about { padding-top: 26px; padding-bottom: 26px; }
+#publications { padding-top: 30px; }
 @media (max-width: 760px) { .nav-row { min-height: 80px; } .hero { padding-top: 30px; padding-bottom: 30px; } #publications { padding-top: 32px; } }
